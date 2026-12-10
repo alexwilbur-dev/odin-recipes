@@ -1,1 +1,2 @@
 # odin-recipes
+This project is a recipe page built with HTML. It will demonstraight the use of headers, paragraphs, ordered & unordered lists, links, & images. Commit messages will be used to show an understanding of how to use Git & GitHub
