@@ -1,0 +1,8 @@
+.nav-bar{
+    background-color: #527553;
+    flex-direction: row;
+}
+
+a {
+    text-decoration: none;
+}
