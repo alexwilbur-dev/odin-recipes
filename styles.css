@@ -10,15 +10,12 @@ body {
 }
 
 .nav-bar {
-    display: inline-flex;
+    display: flex;
     padding: 1rem 2rem;
     background-color: #8D9059;
-    width: 100vw;
+    width: 100%;
     justify-content: space-between;
-}
-
-h1 {
-    align-self: center;
+    align-items: center;
 }
 
 a {
@@ -35,11 +32,32 @@ a {
     padding: 0 .5rem;
 }
 
-.body {
+.main-content {
     display: flex;
-    
+    flex-direction: column;
+    align-items: center;
 }
 
 img {
     width: 30vw;
+    height: auto;
+}
+
+p {
+    max-width: 65ch;
+}
+
+ol, ul {
+    min-width: 65ch;
+    max-width: 65ch;
+}
+
+h2 {
+    margin-bottom: 0.75rem;
+}
+
+.instructions, 
+.ingredients, 
+img {
+    margin-top: 1.5rem;
 }
