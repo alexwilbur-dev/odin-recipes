@@ -35,7 +35,35 @@ a {
 .main-content {
     display: flex;
     flex-direction: column;
-    align-items: center;
+    align-items: start;
+}
+
+.container {
+    margin-left: 20rem;
+
+}
+
+.action-button-bar {
+    display: flex;
+}
+
+.action-button {
+    padding: 1rem 2rem;
+    font-size: 1.125rem;
+    border: none;
+}
+
+.action-button:hover {
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+#save {
+    border-radius: .25rem 0 0 .25rem;
+}
+
+#share {
+    border-radius: 0 .25rem .25rem 0;
 }
 
 img {
@@ -45,6 +73,7 @@ img {
 
 p {
     max-width: 65ch;
+    margin-bottom: 1rem;
 }
 
 ol, ul {
@@ -53,6 +82,8 @@ ol, ul {
 }
 
 h2 {
+    font-size: 2.15rem;
+    margin-top: 7rem;
     margin-bottom: 0.75rem;
 }
 
@@ -61,3 +92,4 @@ h2 {
 img {
     margin-top: 1.5rem;
 }
+
